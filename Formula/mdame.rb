@@ -1,25 +1,25 @@
 class Mdame < Formula
   desc "A local markdown viewer and editor, served to your browser"
   homepage "https://github.com/KamalF/mdame"
-  version "0.2.3"
+  version "0.3.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/KamalF/mdame/releases/download/v0.2.3/mdame-aarch64-apple-darwin.tar.xz"
-      sha256 "ed774d7041ca70834b58508fd232f8a36ad1f0390b67e7334572f7728f3e993b"
+      url "https://github.com/KamalF/mdame/releases/download/v0.3.0/mdame-aarch64-apple-darwin.tar.xz"
+      sha256 "6531f339aaf9271212063bc43736572c19993a4c5054824337edb75476d75863"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/KamalF/mdame/releases/download/v0.2.3/mdame-x86_64-apple-darwin.tar.xz"
-      sha256 "4c644ffeabeb773c0d0edd5d84079a3c05531c4599130174092a0e6bb1f907e0"
+      url "https://github.com/KamalF/mdame/releases/download/v0.3.0/mdame-x86_64-apple-darwin.tar.xz"
+      sha256 "1c5a5eb798a749192b8f75e5e6e86aa694895e073b1e2cd93e0cb37491f86577"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/KamalF/mdame/releases/download/v0.2.3/mdame-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "8400113e976f00350cc76e4cebc131dafb65044d09948e0efbaed31937f8fe81"
+      url "https://github.com/KamalF/mdame/releases/download/v0.3.0/mdame-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "ade5b4434f5fa34a2438cd0be2e98b6336f998d3a26e1d38f27e62637d789b3e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/KamalF/mdame/releases/download/v0.2.3/mdame-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "2358f7c0ccd8f109807cf0ac76ab766096f4b73f59aff7776dc134b18c158758"
+      url "https://github.com/KamalF/mdame/releases/download/v0.3.0/mdame-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "220e9c25ab4baf383037ee057eb4c120c6c4d38f082f4cdebb54f6d2104b4ff9"
     end
   end
   license "MIT"
